@@ -387,7 +387,7 @@ every prompt into a report. Settings are a single letter string:
 
 Store local credentials in `.env` at the checkout root. It is gitignored, loaded
 by `swarmctl` and by the cron jobs, and never printed. `chmod 600 .env`. The
-GitHub token option is documented in `MRD.txt` (P3-4) and
+GitHub token option is documented in
 [docs/CONNECTIONS.md](docs/CONNECTIONS.md).
 
 ---

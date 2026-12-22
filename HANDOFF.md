@@ -106,7 +106,7 @@ could re-serve old events on a busy relay. It now evicts one id at a time.
 
 ## Readiness (2026-11-08)
 
-`MRD.txt` is the human-only list. `swarmctl readiness` is the same list, executable:
+The human-only list lives in the private audit notes. `swarmctl readiness` is the same list, executable:
 every money-path precondition, each tagged `human` or `machine`, with the exact
 command that clears it. It exits non-zero until the path is actually clear.
 

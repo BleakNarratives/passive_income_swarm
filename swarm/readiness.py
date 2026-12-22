@@ -2,7 +2,7 @@
 swarm.readiness — what stands between this checkout and *safe* paid traffic
 ===========================================================================
 
-`MRD.txt` is a document, and documents drift. This module is the same list,
+The private audit notes list the human-only items, and documents drift. This module is the same list,
 executable, against the actual filesystem and environment.
 
 Two owners, and the distinction is the whole point:
@@ -529,7 +529,7 @@ def format_report(report: Dict[str, Any]) -> str:
     machine = [c for c in blocked if c.get("owner") == MACHINE]
     if human:
         lines.append("")
-        lines.append("only you can clear these (see MRD.txt):")
+        lines.append("only you can clear these (see the private audit notes):")
         for check in human:
             lines.append(f"  {check['id']}: {check.get('action', '')}")
     if machine:
